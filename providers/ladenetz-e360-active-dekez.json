@@ -1,0 +1,18 @@
+{
+  "name": "ladenetz.de / e360 active",
+  "acPrice": 0.59,
+  "dcPrice": 0.69,
+  "acRoamingPrice": 0.59,
+  "dcRoamingPrice": 0.69,
+  "basicFee": 5,
+  "supportedNetworks": [
+    "ladenetz.de"
+  ],
+  "country": "DE",
+  "footnote": "Auto-imported on 12/10/2026",
+  "comment": "Card fee once: €2.99 Max 5 cards Empfohlen für: Gelegenheitsfahrer, ideal bis 400 km/Monat. Ladevorgänge: Weniger als 4/Monat, ca. 20 kWh/Ladung. Lademenge: Bis zu 80 kWh/Monat. Einsatz: Für kurze, städtische Fahrten. Zusätzliche Infos: ladenetz.de Verbund (Stadtwerke, Kommunen),* externe Roaming Partner (z.B. Ionity, Allego, EnBW AG, Shell Recharge Solutions).",
+  "link": "https://energie360.ladecloud.de/contract/details/49635d8d-07a7-43b1-a446-77e3b8021681",
+  "isAffiliate": false,
+  "hidden": false,
+  "sourceProviderId": "0a2ccf87-0bdd-4f0c-95b2-b8a8f33be55b"
+}

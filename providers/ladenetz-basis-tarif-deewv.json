@@ -1,0 +1,18 @@
+{
+  "name": "ladenetz.de / Basis Tarif",
+  "acPrice": 0.59,
+  "dcPrice": 0.74,
+  "acRoamingPrice": null,
+  "dcRoamingPrice": null,
+  "basicFee": 12,
+  "supportedNetworks": [
+    "ladenetz.de"
+  ],
+  "country": "DE",
+  "footnote": "Auto-imported on 12/10/2026",
+  "comment": "Card fee once: €15.00 Max 500 cards Der Zeittarif gilt von 9-21 Uhr (max. 20 €). Ladevorgänge werden mit der monatlichen Ladekartengebühr verrechnet. Die angegebenen Preise sind Bruttopreise.",
+  "link": "https://ewv.ladecloud.de/contract/details/106b7dad-47b3-4795-86b7-ff0a1b999f84",
+  "isAffiliate": false,
+  "hidden": false,
+  "sourceProviderId": "51d95102-34e8-4188-877c-bb1a78b86a77"
+}

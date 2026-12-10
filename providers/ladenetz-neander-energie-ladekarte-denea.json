@@ -1,0 +1,18 @@
+{
+  "name": "ladenetz.de / Neander Energie Ladekarte",
+  "acPrice": 0.48,
+  "dcPrice": 0.58,
+  "acRoamingPrice": 0.58,
+  "dcRoamingPrice": 0.89,
+  "basicFee": 3.5,
+  "supportedNetworks": [
+    "ladenetz.de"
+  ],
+  "country": "DE",
+  "footnote": "Auto-imported on 12/10/2026",
+  "comment": "Card fee once: €10.00 Max 200 cards An DC-Ladepunkten fallen nach der 120 Minute Blockiergebühren in Höhe von 0,10€/Min. an. Bei Nutzung der Neander Energie Ladekarte fallen an AC-Ladepunkten der Neander Energie in der Zeit von 21:00 bis 7:00 Uhr keine Blockiergebühren an. Zu allen weiteren Zeiten und an AC-Ladepunkten die nicht von der Neander Energie betrieben werden, fallen nach der 240 Minute Blockiergebühren von 0,10€/Min. an.",
+  "link": "https://neander-energie.ladecloud.de/contract/details/7c7ceae9-1b6e-4dec-9544-70387263ccc8",
+  "isAffiliate": false,
+  "hidden": false,
+  "sourceProviderId": "5a2a1769-80e9-498c-ad2d-eafd4d773604"
+}

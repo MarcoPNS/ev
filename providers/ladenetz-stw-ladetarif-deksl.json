@@ -1,17 +1,17 @@
 {
   "name": "ladenetz.de / STW Ladetarif",
-  "acPrice": 0.53,
-  "dcPrice": 0.65,
-  "acRoamingPrice": 0.53,
-  "dcRoamingPrice": 0.65,
+  "acPrice": 0.49,
+  "dcPrice": 0.59,
+  "acRoamingPrice": 0.49,
+  "dcRoamingPrice": 0.59,
   "basicFee": 4,
   "supportedNetworks": [
     "ladenetz.de"
   ],
   "country": "DE",
-  "footnote": "Auto-imported on 5/27/2026",
-  "comment": "Max 50 cards",
-  "link": "https://sw-kassel.ladecloud.de/contract/details/93b36312-ff63-4398-b872-b70762e33b7e",
+  "footnote": "Auto-imported on 12/10/2026",
+  "comment": "Max 50 cards Bitte beachten Sie: Preissenkung ab 01.09.2026: Tarif AC Basis 0,49 €/kWh DC Basis 0,59 €/kWh ladenetz.de Tarif AC ladenetz.de 0,49 €/kWh (zzgl. 0,09 €/Minute ab 120 Min.) DC ladenetz.de 0,59 € / kWh (zzgl. 0,09 €/Minute ab 60 Min.) P&R ohne Zeitgeb. AC 0,49 €/kWh STW-Ladepunkte (AC, keine Zeitgebühr von 22-6 Uhr) AC 0,49 €/kWh",
+  "link": "https://sw-kassel.ladecloud.de/contract/details/e553d83f-35a8-4f13-a36e-4f62f4993f76",
   "isAffiliate": false,
   "hidden": false,
   "sourceProviderId": "325434d2-be42-47d7-83dc-76cc22e4720b"

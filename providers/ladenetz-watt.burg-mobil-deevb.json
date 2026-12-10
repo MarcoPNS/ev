@@ -1,0 +1,18 @@
+{
+  "name": "ladenetz.de / watt.burg mobil",
+  "acPrice": 0.56,
+  "dcPrice": 0.66,
+  "acRoamingPrice": 0.56,
+  "dcRoamingPrice": 0.66,
+  "basicFee": 0,
+  "supportedNetworks": [
+    "ladenetz.de"
+  ],
+  "country": "DE",
+  "footnote": "Auto-imported on 12/10/2026",
+  "comment": "Max 20 cards",
+  "link": "https://backend.ladecloud.de/storage-service/files/2f811ff4-9d75-4976-a467-caa0c0ae6e22",
+  "isAffiliate": false,
+  "hidden": false,
+  "sourceProviderId": "92d92f82-1538-42c9-a208-e4829600d6df"
+}

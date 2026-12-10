@@ -1,0 +1,18 @@
+{
+  "name": "ladenetz.de / swL-Drive",
+  "acPrice": 0.49,
+  "dcPrice": 0.59,
+  "acRoamingPrice": 0.59,
+  "dcRoamingPrice": 0.69,
+  "basicFee": 0.99,
+  "supportedNetworks": [
+    "ladenetz.de"
+  ],
+  "country": "DE",
+  "footnote": "Auto-imported on 12/10/2026",
+  "comment": "Card fee once: €2.90 Max 5 cards ² Im Zeitraum von 07:00 Uhr bis 19:00 Uhr wird zzgl. ein Minutenpreis erhoben: AC: ab 241. Minute zzgl. 0,10€/min DC: ab 91. Minute zzgl. 0,10€/min",
+  "link": "https://stadtwerkelangenfeld.ladecloud.de/contract/details/22f00c61-9541-4659-b29d-a9b0637c90d9",
+  "isAffiliate": false,
+  "hidden": false,
+  "sourceProviderId": "dd05599e-3569-4f04-94ad-5ce6e37c5d21"
+}

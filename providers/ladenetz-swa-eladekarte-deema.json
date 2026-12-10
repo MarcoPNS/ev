@@ -1,0 +1,18 @@
+{
+  "name": "ladenetz.de / swa eLadekarte",
+  "acPrice": 0.55,
+  "dcPrice": 0.65,
+  "acRoamingPrice": 0.55,
+  "dcRoamingPrice": 0.65,
+  "basicFee": 1.5,
+  "supportedNetworks": [
+    "ladenetz.de"
+  ],
+  "country": "DE",
+  "footnote": "Auto-imported on 12/10/2026",
+  "comment": "Card fee once: €6.90 Max 100 cards Blockier-/Zeitgebühren*: AC - 0,07€/min. (spät. nach 180 Min.); DC - 0,14€/min. (spät. nach 60 Min.). Sie beginnt nach beendetem Ladevorgang + 15 Min. bzw. spätestens nach definierter Zeit. Dies gilt unabhängig davon, ob die Energieübertragung noch andauert. Beginn der Zeitrechnung ist der Ladebeginn. | Tag/Nach-Tarif: Der bei Ladebeginn gültige Arbeitspreis gilt für den gesamten Ladevorgang.",
+  "link": "https://swa.ladecloud.de/contract/details/90bca88f-1248-47f9-b8e8-0a56dc901b37",
+  "isAffiliate": false,
+  "hidden": false,
+  "sourceProviderId": "5b3354eb-facc-4cee-9e83-748a68306e93"
+}

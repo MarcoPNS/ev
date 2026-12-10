@@ -1,0 +1,18 @@
+{
+  "name": "ladenetz.de / Stadtwerke Netzdienste Dreieich Neu-Isenburg (SDNI) Ladekarte",
+  "acPrice": 0.54,
+  "dcPrice": 0.67,
+  "acRoamingPrice": 0.54,
+  "dcRoamingPrice": 0.67,
+  "basicFee": 5.99,
+  "supportedNetworks": [
+    "ladenetz.de"
+  ],
+  "country": "DE",
+  "footnote": "Auto-imported on 12/10/2026",
+  "comment": "Max 10 cards",
+  "link": "https://sdni.ladecloud.de/contract/details/db006566-3308-458c-8750-dd24286402a6",
+  "isAffiliate": false,
+  "hidden": false,
+  "sourceProviderId": "cb6a7342-ed90-419f-af32-7686efb2b51f"
+}

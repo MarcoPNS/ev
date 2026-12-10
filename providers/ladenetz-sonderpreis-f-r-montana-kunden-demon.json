@@ -1,0 +1,18 @@
+{
+  "name": "ladenetz.de / Sonderpreis für MONTANA Kunden*",
+  "acPrice": 0.55,
+  "dcPrice": 0.69,
+  "acRoamingPrice": 0.55,
+  "dcRoamingPrice": 0.69,
+  "basicFee": 6.95,
+  "supportedNetworks": [
+    "ladenetz.de"
+  ],
+  "country": "DE",
+  "footnote": "Auto-imported on 12/10/2026",
+  "comment": "Max 5 cards * Der Vorteil besteht nur, solange eine aktive Energiebelieferung mit Strom oder Erdgas mit der MONTANA Energieversorgung GmbH & Co. KG besteht.",
+  "link": "https://montana.ladecloud.de/contract/details/98551102-8944-425b-85d4-839c1d603d25",
+  "isAffiliate": false,
+  "hidden": false,
+  "sourceProviderId": "bef570cd-37bc-4a5b-a4a5-339cd9d12f73"
+}

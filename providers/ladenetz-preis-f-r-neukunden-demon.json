@@ -1,0 +1,18 @@
+{
+  "name": "ladenetz.de / Preis für Neukunden**",
+  "acPrice": 0.55,
+  "dcPrice": 0.69,
+  "acRoamingPrice": 0.55,
+  "dcRoamingPrice": 0.69,
+  "basicFee": 9.95,
+  "supportedNetworks": [
+    "ladenetz.de"
+  ],
+  "country": "DE",
+  "footnote": "Auto-imported on 12/10/2026",
+  "comment": "Card fee once: €9.95 Max 5 cards ** Dieser Tarif gilt für alle Personen, die keinen aktiven Vertrag zur Energiebelieferung mit Strom oder Erdgas mit der MONTANA Energieversorgung GmbH & Co. KG haben.",
+  "link": "https://montana.ladecloud.de/contract/details/78f49469-c3d9-4724-b81a-62e35c75d39d",
+  "isAffiliate": false,
+  "hidden": false,
+  "sourceProviderId": "bef570cd-37bc-4a5b-a4a5-339cd9d12f73"
+}

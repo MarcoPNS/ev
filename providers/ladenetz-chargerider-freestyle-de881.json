@@ -1,0 +1,18 @@
+{
+  "name": "ladenetz.de / ChargeRider - Freestyle",
+  "acPrice": 0,
+  "dcPrice": 0,
+  "acRoamingPrice": 0,
+  "dcRoamingPrice": 0,
+  "basicFee": 0,
+  "supportedNetworks": [
+    "ladenetz.de"
+  ],
+  "country": "DE",
+  "footnote": "Auto-imported on 12/10/2026",
+  "comment": "Card fee once: €14.99 Max 50 cards",
+  "link": "https://backend.ladecloud.de/storage-service/files/1be6c7bf-206c-460b-a8e3-c74ca8a7a3c4",
+  "isAffiliate": false,
+  "hidden": false,
+  "sourceProviderId": "7dd87667-2cf7-4bf0-a969-a717401aface"
+}
